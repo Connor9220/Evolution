@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+
+    <name>Evolution</name>
+    <description>A visual timeline of your model's evolution: the features of a PartDesign Body, a Part workbench model or a CAM Job in order along the bottom of the window. Drag the marker to roll back and forward, step through, edit and reorder.</description>
+    <icon>freecad/Evolution/Resources/Icons/Evolution.svg</icon>
+
+    <version>0.1.0</version>
+    <date>2026-12-16</date>
+
+    <maintainer email="billy@ivdc.com">Billy Huddleston</maintainer>
+    <author email="billy@ivdc.com">Billy Huddleston</author>
+
+    <license file="LICENSE">LGPL-2.1-or-later</license>
+
+    <freecadmin>1.1.0</freecadmin>
+    <pythonmin>3.11</pythonmin>
+
+    <url type="repository" branch="main">https://github.com/Connor9220/FreeCAD-Evolution</url>
+    <url type="bugtracker">https://github.com/Connor9220/FreeCAD-Evolution/issues</url>
+    <url type="readme">https://raw.githubusercontent.com/Connor9220/FreeCAD-Evolution/main/README.md</url>
+
+    <depend type="internal">PartDesign</depend>
+
+    <tag>timeline</tag>
+    <tag>PartDesign</tag>
+    <tag>history</tag>
+    <tag>rollback</tag>
+    <tag>Part</tag>
+    <tag>CAM</tag>
+
+    <content>
+        <other>
+            <name>Evolution</name>
+            <subdirectory>./freecad/Evolution/</subdirectory>
+            <icon>Resources/Icons/Evolution.svg</icon>
+        </other>
+    </content>
+
+</package>
