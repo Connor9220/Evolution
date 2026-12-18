@@ -16,9 +16,9 @@
     <freecadmin>1.1.0</freecadmin>
     <pythonmin>3.11</pythonmin>
 
-    <url type="repository" branch="main">https://github.com/Connor9220/FreeCAD-Evolution</url>
-    <url type="bugtracker">https://github.com/Connor9220/FreeCAD-Evolution/issues</url>
-    <url type="readme">https://raw.githubusercontent.com/Connor9220/FreeCAD-Evolution/main/README.md</url>
+    <url type="repository" branch="main">https://github.com/Connor9220/Evolution</url>
+    <url type="bugtracker">https://github.com/Connor9220/Evolution/issues</url>
+    <url type="readme">https://raw.githubusercontent.com/Connor9220/Evolution/main/README.md</url>
 
     <depend type="internal">PartDesign</depend>
 
