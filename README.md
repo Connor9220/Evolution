@@ -1,6 +1,6 @@
-# Evolution
+![Evolution](https://raw.githubusercontent.com/Connor9220/Evolution/main/freecad/Evolution/Resources/Icons/Evolution.svg)
 
-<img src="https://raw.githubusercontent.com/Connor9220/Evolution/main/freecad/Evolution/Resources/Icons/Evolution.svg" alt="Evolution icon" width="96" align="right">
+# Evolution
 
 A visual timeline of your model's evolution, along the bottom of the 3D view. It shows, in order:
 
