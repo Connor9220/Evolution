@@ -1,5 +1,7 @@
 # Evolution
 
+<img src="https://raw.githubusercontent.com/Connor9220/Evolution/main/freecad/Evolution/Resources/Icons/Evolution.svg" alt="Evolution icon" width="96" align="right">
+
 A visual timeline of your model's evolution, along the bottom of the 3D view. It shows, in order:
 
 - the active PartDesign Body's features, with the Body's Tip as the marker;
@@ -7,6 +9,8 @@ A visual timeline of your model's evolution, along the bottom of the 3D view. It
   everything it is built from, in creation order;
 - with no active Body, the CAM Job of the selected object: its operations, each dressup chain
   shown together (needs the CAM workbench).
+
+![Playing a Body's timeline from the first sketch to the finished part](docs/images/playthrough.gif)
 
 Common to all three:
 
@@ -18,6 +22,21 @@ Common to all three:
 - Hover an icon to highlight it in 3D; click to select it; double-click to edit it.
 - Right-click for Edit, Roll to before/after, Show in tree, and Suppress (Body) or
   Activate/Deactivate (CAM).
+
+Up close: features in the model, two suppressed ones with the red strike line, and the marker
+with the rolled-back features greyed after it.
+
+![The timeline up close](docs/images/timeline.png)
+
+Rolled back halfway: the features past the marker are greyed and left out of the model. Hover
+an icon for its name and state.
+
+![Rolled back halfway](docs/images/rolled-back.png)
+
+Two features suppressed: their icons get the red strike line, and the model loses the small
+ribs they cut.
+
+![Two features suppressed](docs/images/suppressed.png)
 
 **Body.** Rolling back moves the Tip; one marker move is one undo step. Sketches the marker has
 passed but no feature has used yet are shown. Where the Tip alone can't place the marker (just
